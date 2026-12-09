@@ -29,6 +29,7 @@ extern "C" DLLEXPORT constinit auto SKSEPlugin_Version = []()
     v.CompatibleVersions({ 
         REL::Version(1, 6, 1170, 0),
         REL::Version(1, 6, 1179, 0),
+        REL::Version(1, 6, 1179, 1),
         REL::Version(1, 7, 104, 0)
     });
 
