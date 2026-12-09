@@ -15,8 +15,7 @@ namespace settings
     static REX::INI::Bool bDisableRCtrl("Keys", "bDisableRCtrl", false);
 
     // [Experimental]
-    static REX::INI::U32  uInterpolationBufferMs("Experimental", "uInterpolationBufferMs", 300);
-    static REX::INI::Bool bNoAnimationDelay("Experimental", "bNoAnimationDelay", false);
+    // -
 
     inline void Load()
     {

@@ -14,7 +14,5 @@ namespace hooks
         AppendVersionInCrashLogs::Install(); // Doesn't do anything as of now
         ChangeUIActivationKeys::Install();
         ChangeDebugMenuKey::Install();
-        InterpolationBufferMs::Install();
-        NoAnimationDelay::Install();
     }
 }
